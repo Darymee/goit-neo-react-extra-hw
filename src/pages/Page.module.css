@@ -1,0 +1,31 @@
+.section {
+  width: min(720px, 100%);
+  margin: 0 auto;
+  padding: 22px;
+  border-radius: 18px;
+  background: #0b1220;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  box-shadow: 0 10px 26px rgba(0, 0, 0, 0.28);
+}
+
+.title {
+  margin: 0 0 10px;
+  font-size: clamp(24px, 3vw, 34px);
+  font-weight: 900;
+}
+
+.subtitle {
+  margin: 0 0 12px;
+  color: rgba(234, 240, 255, 0.75);
+}
+
+.narrow {
+  width: min(440px, 100%);
+}
+
+.greeting {
+  margin-top: 18px;
+  font-size: 24px;
+  font-weight: 600;
+  color: #a9c1ff;
+}
